@@ -7,6 +7,6 @@
     "bump": "node bump.js"
   },
   "devDependencies": {
-    "@bubblewrap/cli": "1.28.0"
+    "@bubblewrap/cli": "1.28.1"
   }
 }
